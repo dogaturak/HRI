@@ -442,12 +442,12 @@ def main(session, details):
 
 # ── WAMP connection ───────────────────────────────────────────────────────────
 wamp = Component(
-    transports=[{
-        "url": "ws://wamp.robotsindeklas.nl",
-        "serializers": ["msgpack"],
-        "max_retries": 0,
-    }],
-    realm="rie.6a26bd5d8a2cba4f82b870b0",
+	transports=[{
+		"url": "ws://wamp.robotsindeklas.nl",
+		"serializers": ["msgpack"],
+		"max_retries": 0
+	}],
+	realm="rie.6a27e5468a2cba4f82b875da",
 )
 
 wamp.on_join(main)
